@@ -10,7 +10,7 @@ pipeline {
 
             steps {
 
-                echo 'Code checkout completed'
+                echo 'Code checkout completed secound'
 
             }
 
